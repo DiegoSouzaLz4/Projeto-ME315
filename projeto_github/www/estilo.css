@@ -1,0 +1,7 @@
+/* Visual do site: só ajustes pequenos sobre o tema do bslib */
+body { background: #f4f6f9; }
+.login { max-width: 360px; margin: 12vh auto; }
+.tabela { font-size: 0.85rem; }
+.tabela th { white-space: nowrap; }
+.bslib-value-box .value-box-title { font-size: 0.8rem; }
+.accordion { margin-top: 1rem; }
