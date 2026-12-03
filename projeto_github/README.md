@@ -293,10 +293,3 @@ install.packages(c("DBI", "RSQLite", "xml2", "shiny", "bslib"))
 Os dados (planilhas do SJR, currículos e o banco) não vão para o
 repositório. O R precisa estar em UTF-8.
 
-## Decisões assumidas
-
-- Pedido no ano `A`: o período base é de 4 anos terminando em `A`
-  (parâmetro `anos_base` em `calcular_periodo()`).
-- O limite do PcD é de +1 ano sobre o período base.
-- O mesmo título e ano em revistas diferentes é tratado como o mesmo
-  artigo (caso real de uma revista com dois nomes cadastrados).
